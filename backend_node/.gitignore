@@ -1,0 +1,67 @@
+# 🔒 Variáveis de ambiente (NUNCA subir)
+
+.env
+.env.*
+!.env.example
+
+# 📦 Dependências
+
+node_modules/
+
+# 🛠️ Build (compilação do NestJS)
+
+dist/
+build/
+
+# 🧾 Logs
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 💻 Arquivos do sistema
+
+.DS_Store
+Thumbs.db
+
+# 🧩 IDE / Editor
+
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🧪 Testes / cobertura
+
+coverage/
+
+# 🔄 Cache
+
+.cache/
+.nyc_output/
+
+# 🐳 Docker
+
+docker-compose.override.yml
+
+# 🔐 Arquivos sensíveis
+
+*.pem
+*.key
+
+# 📁 Uploads locais (se existir)
+
+uploads/
+
+# 🗄️ Banco local
+
+*.sqlite
+*.db
+
+# 📦 Arquivos temporários
+
+tmp/
+temp/
+*.tmp
